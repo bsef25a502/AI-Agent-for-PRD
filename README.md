@@ -2,6 +2,10 @@
 ### AI-powered requirements inspection and quality assessment
 
 PRD Analyzer analyzes Product Requirements Documents (PRDs), finds requirement defects, rates each requirement, and generates an inspection report. Built with **React, n8n, and Google Gemini**.
+## 🌐 Live Demo
+
+🚀 **Try the PRD Analyzer Agent:**  
+[Click here to explore the live website](https://prd-analyzer-agent-l385vwsus-case-abdullah.vercel.app/)
 
 ## 📸 n8n - Connections
 
