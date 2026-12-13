@@ -5,7 +5,7 @@ PRD Analyzer analyzes Product Requirements Documents (PRDs), finds requirement d
 ## 🌐 Live Demo
 
 🚀 **Try the PRD Analyzer Agent:**  
-[Click here to explore the live website](https://prd-analyzer-agent-l385vwsus-case-abdullah.vercel.app/)
+[Click here to view live website](https://prd-analyzer-agent-l385vwsus-case-abdullah.vercel.app/)
 
 ## 📸 n8n - Connections
 
