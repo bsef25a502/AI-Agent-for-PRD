@@ -298,7 +298,7 @@ PRD-Analyzer-Agent/
 - Self-evaluation reduces certain output errors but cannot guarantee factual correctness.
 - Final requirements should always be reviewed and approved by relevant stakeholders and software engineering professionals.
 
-## 🗺️ Roadmap
+## 🛠️ Planned Enhancements
 
 - [ ] SRS and Vision document support.
 - [ ] More document format support.
