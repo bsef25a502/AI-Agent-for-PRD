@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 AI Agent: PRD Analyzer – Automated Requirements Inspection & Defect Detection
 
 ### AI-powered requirements inspection and quality assessment
@@ -321,3 +322,6 @@ Software Engineering Student | MERN Stack Developer
 > "Detect defects early, verify AI-generated requirements, and build better software."
 
 ⭐ Star the repository if you find it useful!
+=======
+# AI-Agent-for-PRD
+>>>>>>> 79610e8d5f243aae11248f602274436e05b9703c
